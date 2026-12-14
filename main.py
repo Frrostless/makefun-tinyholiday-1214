@@ -2,10 +2,10 @@
 
 import os
 
-# Version 2: the kitchen bow.
+# Version 3: November, answered warmly.
 LINE = (
-    "Almost Done Day: finish the smallest unfinished thing in the "
-    "house and take a bow in the kitchen."
+    "Reply to the Old Text Day: answer one message from November "
+    "with warmth and no explanation."
 )
 
 
