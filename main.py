@@ -2,10 +2,10 @@
 
 import os
 
-# Version 3: November, answered warmly.
+# Version 4: mismatched gloves.
 LINE = (
-    "Reply to the Old Text Day: answer one message from November "
-    "with warmth and no explanation."
+    "Lost Glove Memorial: wear two mismatched gloves all day in "
+    "honor of every glove that never came home."
 )
 
 
