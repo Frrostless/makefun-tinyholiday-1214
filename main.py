@@ -2,10 +2,10 @@
 
 import os
 
-# Version 1 (champion): dessert first, sun's fault.
+# Version 2: the kitchen bow.
 LINE = (
-    "Early Dark Feast: eat dessert before dinner because the sun set "
-    "at four and rules are clearly negotiable."
+    "Almost Done Day: finish the smallest unfinished thing in the "
+    "house and take a bow in the kitchen."
 )
 
 
