@@ -2,10 +2,10 @@
 
 import os
 
-# Version 4: mismatched gloves.
+# Version 1 (champion): dessert first, sun's fault.
 LINE = (
-    "Lost Glove Memorial: wear two mismatched gloves all day in "
-    "honor of every glove that never came home."
+    "Early Dark Feast: eat dessert before dinner because the sun set "
+    "at four and rules are clearly negotiable."
 )
 
 
